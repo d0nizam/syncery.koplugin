@@ -4,11 +4,10 @@
 # development material (the docs/ folder and PROJECT_PLAN.md) is excluded by
 # simply not being listed — it is never named here.
 #
-#   make build       -> syncery_koplugin.zip   — runtime only, WRAPPED in a
+#   make build       -> syncery.koplugin.zip   — runtime only, WRAPPED in a
 #                       top-level `syncery.koplugin/` folder; the asset attached
 #                       to each GitHub Release.  (KOReader loads only directories
-#                       whose name ends in `.koplugin`; a flat zip would unpack
-#                       to `syncery_koplugin/` with an underscore and NOT load.)
+#                       whose name ends in `.koplugin`.)
 #   make build-full  -> syncery.koplugin-main.zip — the public source tree,
 #                       WRAPPED in a top-level `syncery.koplugin-main/` folder
 #                       (matching GitHub's "Download ZIP" of the main branch):
@@ -19,7 +18,7 @@
 # Run from the repository root (the plugin directory).  Built from the working
 # tree, not git, so uncommitted changes are included.
 
-ZIP_NAME = syncery_koplugin.zip
+ZIP_NAME = syncery.koplugin.zip
 ZIP_FULL = syncery.koplugin-main.zip
 PKG_DIR  = syncery.koplugin
 PKG_DIR_FULL = syncery.koplugin-main
